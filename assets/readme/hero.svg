@@ -55,17 +55,19 @@
     <g id="optimize-step">
       <line x1="714" y1="236" x2="858" y2="236" stroke="#E5EAF2" stroke-width="1.5"/>
       <line x1="950" y1="236" x2="1094" y2="236" stroke="#E5EAF2" stroke-width="1.5"/>
-      <rect x="858" y="219" width="92" height="34" rx="17" fill="#EEF2FF"/>
-      <path d="M874 230c.14 0 .26.09.3.22l.48 1.38 1.38.48a.32.32 0 0 1 0 .6l-1.38.48-.48 1.38a.32.32 0 0 1-.6 0l-.48-1.38-1.38-.48a.32.32 0 0 1 0-.6l1.38-.48.48-1.38c.04-.13.16-.22.3-.22Z" fill="url(#optimize-star)"/>
-      <text x="892" y="242" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="650" fill="#3066E7">改写</text>
+      <g id="hero-optimize-chip">
+        <rect x="858" y="219" width="92" height="34" rx="17" fill="#EEF2FF"/>
+        <path d="M874 230c.14 0 .26.09.3.22l.48 1.38 1.38.48a.32.32 0 0 1 0 .6l-1.38.48-.48 1.38a.32.32 0 0 1-.6 0l-.48-1.38-1.38-.48a.32.32 0 0 1 0-.6l1.38-.48.48-1.38c.04-.13.16-.22.3-.22Z" fill="url(#optimize-star)"/>
+        <text x="892" y="242" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="650" fill="#3066E7">改写</text>
+      </g>
     </g>
 
     <g id="rewritten-text">
       <rect x="696" y="250" width="416" height="118" rx="14" fill="#FFFFFF" stroke="#B9CDF9" stroke-width="1.5"/>
       <text x="714" y="278" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="650" fill="#3066E7">改写后</text>
-      <text x="714" y="308" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" fill="#111827">将输入框右侧优化按钮的图标替换为</text>
-      <text x="714" y="334" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" fill="#111827">草稿框，身份标签保持不动。完成后列出</text>
-      <text x="714" y="360" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" fill="#111827">本次改动的文件清单。</text>
+      <text id="hero-out-1" x="714" y="308" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" fill="#111827">将输入框右侧优化按钮的图标替换为</text>
+      <text id="hero-out-2" x="714" y="334" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" fill="#111827">草稿框，身份标签保持不动。完成后列出</text>
+      <text id="hero-out-3" x="714" y="360" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" fill="#111827">本次改动的文件清单。</text>
     </g>
   </g>
 </svg>

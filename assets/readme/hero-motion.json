@@ -1,0 +1,31 @@
+{
+  "width": 1200,
+  "fps": 30,
+  "duration": 5.0,
+  "colors": 256,
+  "dither": "none",
+  "clip_to_base_alpha": false,
+  "max_size_mb": 2.0,
+  "layers": [
+    {
+      "id": "hero-optimize-chip",
+      "enter": { "start": 0.3, "end": 0.85, "from": [0, 8] },
+      "exit": { "start": 4.2, "end": 4.75, "to": [0, -6] }
+    },
+    {
+      "id": "hero-out-1",
+      "enter": { "start": 0.85, "end": 1.3, "from": [0, 10] },
+      "exit": { "start": 4.15, "end": 4.7, "to": [0, -4] }
+    },
+    {
+      "id": "hero-out-2",
+      "enter": { "start": 1.0, "end": 1.45, "from": [0, 10] },
+      "exit": { "start": 4.15, "end": 4.7, "to": [0, -4] }
+    },
+    {
+      "id": "hero-out-3",
+      "enter": { "start": 1.15, "end": 1.6, "from": [0, 10] },
+      "exit": { "start": 4.15, "end": 4.7, "to": [0, -4] }
+    }
+  ]
+}

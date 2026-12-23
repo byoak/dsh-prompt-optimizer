@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" role="img" aria-labelledby="pair-title pair-desc">
+  <title id="pair-title">为每个专家配一个口吻</title>
+  <desc id="pair-desc">设置界面示意：前端开发配重点强调，切换到产品经理后使用默认口吻。保存后，下一次用该身份优化时会自动使用配对的口吻。</desc>
+
+  <rect width="900" height="380" fill="#F5F7FB"/>
+
+  <text x="48" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600" letter-spacing="1.5" fill="#3066E7">SETTINGS · 身份与口吻</text>
+  <text x="48" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="32" font-weight="750" fill="#111827">为每个专家配一个口吻</text>
+  <text x="48" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" fill="#586174">选中这个身份时自动使用；未配对时跟随默认口吻。</text>
+
+  <rect x="48" y="146" width="804" height="174" rx="20" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1.5"/>
+
+  <text x="80" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#586174">身份</text>
+  <text x="508" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#586174">口吻</text>
+
+  <g id="pair-a">
+    <rect x="80" y="202" width="340" height="52" rx="12" fill="#F8FAFC" stroke="#DCE3EE" stroke-width="1.2"/>
+    <text x="100" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="22" fill="#111827">前端开发</text>
+    <rect x="508" y="202" width="340" height="52" rx="12" fill="#F8FAFC" stroke="#DCE3EE" stroke-width="1.2"/>
+    <text x="528" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="22" fill="#111827">重点强调</text>
+  </g>
+
+  <rect x="438" y="202" width="52" height="52" rx="14" fill="#EEF2FF"/>
+  <text x="451" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#3066E7">1:1</text>
+
+  <text x="80" y="292" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" fill="#586174">保存后，下次用这个身份优化时会自动使用配对的口吻。</text>
+  <text x="752" y="292" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="650" fill="#3066E7">保存后生效</text>
+
+  <g id="pair-b">
+    <rect x="80" y="202" width="340" height="52" rx="12" fill="#F8FAFC" stroke="#3066E7" stroke-width="1.5"/>
+    <text x="100" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="22" fill="#111827">产品经理</text>
+    <rect x="508" y="202" width="340" height="52" rx="12" fill="#F8FAFC" stroke="#3066E7" stroke-width="1.5"/>
+    <text x="528" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="22" fill="#111827">默认</text>
+  </g>
+
+  <text x="48" y="356" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#3066E7">专家 × 口吻 1:1 配对 · 在「提示词与身份」里设置</text>
+</svg>
