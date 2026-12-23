@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Prompt Optimizer：把一句草稿改写成可执行的指令</title>
+  <desc id="hero-desc">DeepSeek Harness 输入框里的指令优化插件。示例展示原稿“把输入框右侧的优化按钮图标换成草稿框，身份标签不动。做好后告诉我改了哪些文件。”被改写成结构清楚、约束完整的直接指令。</desc>
+
+  <defs>
+    <linearGradient id="brand-mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3066E7"/>
+      <stop offset="1" stop-color="#7C37CD"/>
+    </linearGradient>
+    <linearGradient id="optimize-star" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3066E7"/>
+      <stop offset="1" stop-color="#7C37CD"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Page -->
+  <rect width="1200" height="440" fill="#F5F7FB"/>
+
+  <!-- Brand mark -->
+  <g id="wordmark">
+    <rect x="64" y="42" width="38" height="38" rx="11" fill="url(#brand-mark)"/>
+    <path d="M74 52h-5v5M92 52h5v5M74 70h-5v-5M92 70h5v-5" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M83 55.2c.2 0 .37.12.43.31l.95 2.7 2.7.95a.45.45 0 0 1 0 .86l-2.7.95-.95 2.7a.45.45 0 0 1-.86 0l-.95-2.7-2.7-.95a.45.45 0 0 1 0-.86l2.7-.95.95-2.7c.06-.19.23-.31.43-.31Z" fill="#FFFFFF"/>
+    <text x="116" y="69" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="24" font-weight="700" fill="#111827">Prompt Optimizer</text>
+  </g>
+
+  <!-- Title block -->
+  <g id="title-block">
+    <text x="64" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" letter-spacing="1.8" fill="#3066E7">DEEPSEEK HARNESS · COMPOSER PLUGIN</text>
+    <text x="64" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="58" font-weight="750" fill="#111827">把一句草稿，</text>
+    <text x="64" y="264" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="58" font-weight="750" fill="#111827">改写成可执行的指令。</text>
+    <text x="64" y="312" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="22" fill="#586174">在输入框里点一下「优化」。专家视角补全约束，</text>
+    <text x="64" y="344" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="22" fill="#586174">口吻写进正文，改写结果由你决定是否替换。</text>
+    <text x="64" y="396" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" font-weight="600" fill="#3066E7">专家 × 口吻 1:1 配对 · 工作区默认身份 · 可预览 / 回退</text>
+  </g>
+
+  <!-- Real composer specimen -->
+  <g id="composer">
+    <rect x="676" y="50" width="464" height="344" rx="22" fill="#DCE3EE" opacity="0.55"/>
+    <rect x="672" y="46" width="464" height="344" rx="22" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1.5"/>
+
+    <circle cx="700" cy="75" r="5" fill="#3066E7"/>
+    <text x="714" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" font-weight="650" fill="#273041">输入栏</text>
+    <rect x="1030" y="58" width="78" height="32" rx="16" fill="#EEF2FF"/>
+    <text x="1052" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="650" fill="#3066E7">优化</text>
+
+    <g id="original-text">
+      <rect x="696" y="100" width="416" height="118" rx="14" fill="#F8FAFC" stroke="#E5EAF2" stroke-width="1.2"/>
+      <text x="714" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#7A8494">原稿</text>
+      <text x="714" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" fill="#273041">把输入框右侧的优化按钮图标换成</text>
+      <text x="714" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" fill="#273041">草稿框，身份标签不动。做好后告诉</text>
+      <text x="714" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" fill="#273041">我改了哪些文件。</text>
+    </g>
+
+    <g id="optimize-step">
+      <line x1="714" y1="236" x2="858" y2="236" stroke="#E5EAF2" stroke-width="1.5"/>
+      <line x1="950" y1="236" x2="1094" y2="236" stroke="#E5EAF2" stroke-width="1.5"/>
+      <rect x="858" y="219" width="92" height="34" rx="17" fill="#EEF2FF"/>
+      <path d="M874 230c.14 0 .26.09.3.22l.48 1.38 1.38.48a.32.32 0 0 1 0 .6l-1.38.48-.48 1.38a.32.32 0 0 1-.6 0l-.48-1.38-1.38-.48a.32.32 0 0 1 0-.6l1.38-.48.48-1.38c.04-.13.16-.22.3-.22Z" fill="url(#optimize-star)"/>
+      <text x="892" y="242" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="650" fill="#3066E7">改写</text>
+    </g>
+
+    <g id="rewritten-text">
+      <rect x="696" y="250" width="416" height="118" rx="14" fill="#FFFFFF" stroke="#B9CDF9" stroke-width="1.5"/>
+      <text x="714" y="278" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="650" fill="#3066E7">改写后</text>
+      <text x="714" y="308" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" fill="#111827">将输入框右侧优化按钮的图标替换为</text>
+      <text x="714" y="334" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" fill="#111827">草稿框，身份标签保持不动。完成后列出</text>
+      <text x="714" y="360" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" fill="#111827">本次改动的文件清单。</text>
+    </g>
+  </g>
+</svg>

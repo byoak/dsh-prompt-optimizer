@@ -1,0 +1,42 @@
+{
+  "name": "@local/prompt-optimizer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A composer-side instruction optimizer with selectable industry experts, editable prompt resources, a reviewable replace/undo flow, and a local-only history.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "documents.js",
+    "assets/prompts.json",
+    "cordis.patch.yml",
+    "README.md",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "node --test test/host.test.mjs test/documents.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "dependencies": {
+    "exceljs": "4.4.0",
+    "fflate": "0.8.4",
+    "mammoth": "1.13.1",
+    "pdfjs-dist": "4.10.38"
+  }
+}
