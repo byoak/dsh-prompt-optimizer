@@ -5,9 +5,7 @@
 Prompt Optimizer 是 DeepSeek Harness（DSH）的输入框插件。它结合最近对话和可读附件，帮你说清楚要做什么、哪些地方不能动，以及怎样才算完成。**只改写草稿，不会自动发送。**
 
 <p align="center">
-  <img src="./assets/readme/hero.gif" width="100%" alt="改写示意：优化按钮换图标，身份标签保持不动，完成后列出改动文件。">
-  <br>
-  <sub>改写示意 · <a href="./assets/readme/hero.svg">静态版</a></sub>
+  <img src="./assets/readme/style-options/b-night-console-hero.png" width="100%" alt="改写示意：优化按钮换图标，身份标签保持不动，完成后列出改动文件。">
 </p>
 
 | | 示例 |
@@ -61,9 +59,7 @@ npm install
 - **可选口吻**：默认、重点强调、xQc 情绪施压、xQc PUA。口吻体现在改写后的指令正文里，不只是附加说明。
 
 <p align="center">
-  <img src="./assets/readme/pairing-demo.gif" width="100%" alt="配对示意：前端开发使用重点强调，未配对的产品经理使用默认口吻。">
-  <br>
-  <sub>配对示意 · <a href="./assets/readme/pairing-demo.svg">静态版</a></sub>
+  <img src="./assets/readme/style-options/b-night-console-pairing.png" width="100%" alt="配对示意：前端开发使用重点强调，未配对的产品经理使用默认口吻。">
 </p>
 
 ## 上下文与附件
